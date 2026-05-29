@@ -1,0 +1,8 @@
+compilation_log.txt
+fw_jump.elf
+Image 
+libgpioemu.a
+qemu-system-riscv32-sykt
+rootfs.ext2
+tb
+gpioemu.vcd
