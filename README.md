@@ -13,11 +13,13 @@ Projekt obejmuje trzy współpracujące moduły:
 3. **Aplikacja testowa (`main.c`)** — program w języku C testujący poprawność działania całego systemu, w tym przypadki brzegowe i dokładność reprezentacji zmiennoprzecinkowej.
 
 ## Format liczb zmiennoprzecinkowych
-
 Projekt używa niestandardowego 64-bitowego formatu:
-Mantysa znajduje się na 46 bitach [0:45]
-Znak znajduje się na 1 bicie [46]
-Eksponenta znajduje się na 17 bitach [63:47]
+
+|    Pole     | Bity     | Rozmiar  |
+|-------------|----------|----------|
+| Mantysa     |  [45:0]  | 46 bitów |
+| Znak        |  [46]    | 1 bit    |
+| Eksponenta  |  [63:47] | 17 bitów |
 
 ## Interfejs PROCFS
 
